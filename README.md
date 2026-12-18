@@ -1,3 +1,7 @@
+[![make.fun](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
+![rank](https://make.fun/badge/best-card-game-20261218-0000/lmb041117-max/starfall-chains/rank.svg)
+![reward](https://make.fun/badge/best-card-game-20261218-0000/lmb041117-max/starfall-chains/reward.svg)
+
 # 星澜连锁 · Starfall Chains
 
 原创浏览器卡牌对决游戏：把手牌打进与 AI 对手共享的 6×4 棋盘，同元素连成 3 个以上即引爆，
